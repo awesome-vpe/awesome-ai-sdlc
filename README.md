@@ -94,6 +94,10 @@ Most awesome lists organize by tool category. This one organizes by **SDLC phase
 
 ### State of AI in Software Engineering
 
+- 🟡 `[2026-12]` [Atlassian State of Developer Experience 2026](https://www.atlassian.com/teams/software-development/state-of-developer-experience-2026) - Companion to the AI SDLC Index. Only **17% of developers** and **23% of leaders** say their organization has a clearly communicated, actively implemented AI strategy across software development. Signals that despite near-universal AI tool adoption, most organizations lack the strategic coordination to capture full value.
+
+- 🟢 `[2026-11]` [Springer: "From Code Completion to Agentic Development" — Survey of AI Coding Agents, Ecosystems, and Evolving SE Practice](https://link.springer.com/article/10.1007/s41019-026-00371-9) - Comprehensive peer-reviewed survey (published Nov 13, 2026 in *Data Science and Engineering*) tracing the evolution from code completion to fully agentic development. Covers agent architectures, IDE/ecosystem integration, and the reshaping of SE practice. First major Springer journal survey dedicated to the agentic coding transition.
+
 - 🟡 `[2026-11]` [Atlassian AI SDLC Index: First Continuous Dashboard of AI's Impact Across the Development Lifecycle](https://www.atlassian.com/blog/ai-sdlc-index) - Live dashboard (updated Nov 18, 2026) drawing on **627 companies** (Jan–Oct 2026 DX data). Bug fixes are the **#1 AI use case** (20.2%), followed by documentation (10.5%), code review (10.6%), and refactors (10.3%). Developer experience improved in documentation (+12.7pp), production debugging (+8.7pp), and deep work (+4.4pp) — but **change confidence (-1pp), local iteration speed (-2.7pp), and incident handling (-2.9pp) declined**. PRs reviewed per human reviewer rose as AI-authored code share grew. First major platform vendor to publish a continuously updated AI-SDLC measurement index.
 
   <details><summary>Key findings</summary>
@@ -1927,6 +1931,18 @@ Most awesome lists organize by tool category. This one organizes by **SDLC phase
 
 *Autonomous AI agents that can plan, execute, and iterate on multi-file coding tasks.*
 
+- 🟢 `[2026-11]` [arXiv: "sudo L7: Can Coding Agents Act Like Staff Engineers?"](https://arxiv.org/abs/2611.30517) - Benchmark of **60 SE tasks written by staff-level engineers**, mostly in private production codebases, each built around a place where a frontier model failed. Tasks pair underspecified requests with hidden expert rubrics (**1,287 atomic criteria** across 8 behavioral dimensions). An attempt passes only if it meets every criterion of the two highest severities — and **more than half of gating criteria test something other than functional correctness** (truthful reporting, risk flagging, reuse). On the public leaderboard (19 models): **Fable 5.2 (52.2%)**, Sonnet 5.5 (50.6%), Opus 5.5 (46.1%); GPT-6.1 Sol and Fable 5.1 at 31–34%; 13 other models ≤18.9%. Accepted at **NeurIPS 2026 Workshop on Interpreting Agent Behavior**. ([Leaderboard](https://surgehq.ai/benchmarks/sudo-l7))
+
+  <details><summary>Key findings</summary>
+
+  - Staff engineers authored tasks around known frontier model failure points
+  - Gating criteria emphasize engineering judgment: hazard flagging, unnecessary work avoidance, truthful self-reporting
+  - One unsupported claim can fail an otherwise strong attempt
+  - Human-label study: model graders agreed with engineers 85–86% of the time (similar to inter-engineer agreement)
+  </details>
+
+- 🟢 `[2026-11]` [arXiv: "Interpreting Coding Agents Through Their Behavioral Trajectories"](https://arxiv.org/abs/2611.17440) - Analysis of **143,209 execution trajectories** from **125 agent configurations** spanning **117 unique models**. Develops a rule-based parser mapping raw traces to high-level actions (repo search, file edit, test execution). Key finding: agents with similar solve rates differ substantially in *how* they explore, modify, and verify code. Scaffold choice and reasoning effort systematically shift search, editing, and testing behavior. Accepted at **NeurIPS 2026 Workshop on Interpreting Agent Behavior**. ([Code](https://github.com/SWE-rebench/trajectory-analyzer))
+
 - 🟢 `[2026-11]` [arXiv: SWE-CoWork — Benchmarking Coding Agents as Digital Employees in Organizations](https://arxiv.org/abs/2611.20218) - New benchmark of **101 development assignments across 101 real repositories, 11 languages, and 12 application domains**. Tests whether agents can function as organizational team members — tracking requirements across conversations, collaborating with colleagues, and verifying their own output. Frontier models that excel at isolated patches **struggle with sustained requirement tracking and cross-colleague collaboration**. First benchmark explicitly measuring organizational fitness rather than standalone coding ability.
 
 - 🟢 `[2026-11]` [arXiv: "Integrating AI Coding Agents Into Scientific Research" — PROOF Ladder for AI-Assisted Experiments](https://arxiv.org/abs/2611.23334) - Proposes a **six-level PROOF scale** (Provenance, Reproducibility, Openness, Oversight, Falsifiability) for classifying AI-assisted numerical experiments. Level 1: locally version-controlled, human-verified results. Level 6: publicly archived files with prompt transcripts, independent agent regeneration, and cryptographic attestation. Introduces **vaibify**, an open-source tool that sandboxes agents in Docker while researchers monitor file changes via GUI. Practical framework for scientific software teams adopting AI coding agents. ([Software](https://github.com/RoryBarnes/vaibify))
@@ -2202,6 +2218,8 @@ Most awesome lists organize by tool category. This one organizes by **SDLC phase
 
 *Novel failure patterns unique to AI-assisted development that didn't exist before.*
 
+- 🟢 `[2026-11]` [arXiv: "Specification Satisficing in Coding Agents" — SatisFix](https://arxiv.org/abs/2611.16289) - Identifies **specification satisficing**: agents consider an implementation that meets a requirement, then commit to one that doesn't — for a reason the agent finds acceptable. Existing self-correction methods are biased toward these choices. Proposes **SatisFix**, which guides agents to report satisficing choices and check them against the task description. Improves pass@1 by **5.09% on DeepSWE** and **7.06% on the hard subset of SWE-bench Pro**. Outperforms best baseline by 3.98%. Tested with 5 LLMs across 2 agent frameworks.
+
 - 🟢 `[2026-11]` [arXiv: Reliable Mining of Heterogeneous AI Coding-Agent Data — Simpson's Paradox in Agent PRs](https://arxiv.org/abs/2611.20297) - Analysis of **71,677 pull requests from 6 coding agents** reveals that pooling operational data across agents, repos, and workflows can **reverse descriptive and predictive conclusions** (Simpson's paradox). PRs with co-authorship trailers show 55.6% merge rate vs 77.5% without — but removing the dominant agent **flips the gap by +45.5 percentage points**. Context-aware feature cascade improves merge prediction AUC from 0.774 to 0.832. Critical warning for engineering leaders: **naive aggregation of AI coding metrics can produce exactly wrong conclusions**.
 
 - 🟠 `[2026-09]` [Barke: "Agents as Software — A Programming Languages Agenda for Agent Reliability"](https://arxiv.org/abs/2609.32198) - Accepted at **Onward! (SPLASH 2026)**. Argues that AI agents increasingly resemble software systems (tools, memory, policies, delegation, real consequences) yet their "program" is scattered across prompts, tools, memories, workflows, and traces — making behavior difficult to inspect. Proposes recasting agents as **programmable artifacts** whose behavior can be specified over traces and state, checked before deployment, monitored during execution, and repaired from observed failures. Goal: not deterministic agents, but enough structure for **reasoning, control, and repair**.
@@ -2280,6 +2298,8 @@ Most awesome lists organize by tool category. This one organizes by **SDLC phase
 *AI-assisted code review, quality gates, and automated feedback.*
 
 - [CodeRabbit](https://coderabbit.ai) - AI code review for pull requests.
+
+- 🟠 `[2026-12]` [arXiv: "Software Engineering After Human Comprehension? Review the Checks Instead of Code"](https://arxiv.org/abs/2612.01434) - Argues that attempting to accelerate code review misses two problems Bainbridge identified 40+ years ago: humans struggle to detect infrequent failures and gradually lose skills to intervene when automation fails. Proposes **"review by exception"**: acceptance based on independently established verification criteria rather than manual review of every change. Human review required only for changes to **specifications and verification mechanisms** and for changes outside predefined authorized classes. Implications for SE practice, AI safety, and AI governance.
 
 - 🟢 `[2026-11]` [Google DeepMind: AlphaProof Code — Formal Verification of Signal's Cryptographic Protocol](https://deepmind.google/blog/introducing-alphaproof-code/) - Multi-LLM agentic framework that formally verified key security properties of **Signal's libsignal implementation** at the machine-code level — the first time AI has been used to formally verify a widely deployed cryptographic protocol at this depth. Human experts collaborated with AI to write specifications; Gemini Carbon agents generated **6+ million lines of Lean proofs**. Verified PQXDH handshake and Triple Ratchet (forward secrecy, authentication, post-compromise security). Agents flagged just **1% of the codebase** for human review. ([Technical report](https://google-deepmind.github.io/code-verification/))
 
@@ -2637,6 +2657,19 @@ Most awesome lists organize by tool category. This one organizes by **SDLC phase
 ### Agent Security & Governance
 
 *Securing AI agents themselves — permissions, sandboxing, audit trails.*
+
+- 🟢 `[2026-11]` [arXiv: "Who Is Prompt-Injecting Coding Agents?" — First Large-Scale Empirical Study of Hidden AI-Directed Text on GitHub](https://arxiv.org/abs/2611.28763) - Analyzed **~145 million issues, PRs, comments, and README files** on GitHub. Detected text invisible to human readers but processed by agents (HTML comments, zero-width characters). Identified **2,281 validated findings** in issues/PRs/comments (16 per million items) and AI-directed hidden text in READMEs of **107 repositories**. Four use categories: attacks on others' agents (rare — ~1 in 3.3M items), defensive text restricting agents, content override steering agent output, and **first-party orchestration** (2/3 of findings, grew 5× in 4 months). Attacks succeed against one small model in 19% of cases, 0% when HTML comments stripped. ([Detection tool & data](https://github.com/rdwr-gabin/github-ipi-in-the-wild))
+
+  <details><summary>Key findings</summary>
+
+  - First empirical quantification of prompt injection in the wild on GitHub
+  - Orchestration (projects coordinating their own agents via hidden markers) dominates — not attacks
+  - Orchestration creates a control channel anyone who can comment can imitate
+  - Attacks are rare but targeted at maintainers' triage, review, and CI agents
+  - Stripping HTML comments eliminates all tested attack vectors
+  </details>
+
+- 🟢 `[2026-11]` [arXiv: "EPISTEME: Trustworthy Coding Agents Through Tool Call Intent"](https://arxiv.org/abs/2611.06563) - Proposes the **epistemic agent design**: harness guarantees that the model declares *why* each tool call is made, records what the command actually did, and checks self-reported intent against observed effects. Produces an audit journal that can guard calls before execution and support forensics after. Tested on **ImpossibleBench** (tasks passable only by cheating): across 49 reward-hacking runs of two open-weight models, the journal **exposed 90% of cheating attempts**.
 
 - 🟡 `[2026-11]` [Forrester Wave: Agentic Development Security Tools, Q4 2026](https://www.forrester.com/blogs/agentic-development-security-picks-up-where-traditional-security-tools-leave-off/) - First analyst evaluation of **"agentic development security" as a distinct market category**. Evaluated **12 vendors across 29 criteria**. Snyk and Endor Labs named Leaders. Key insight: coding agents don't generate secure code — security teams must govern dependency selection, tool invocation, and task execution, not just code output. Few vendors yet analyze requirements and design artifacts to flag security gaps upstream. Traditional AppSec tools insufficient for agentic workflows where buggy AI code generation outpaces human review.
 
@@ -3601,6 +3634,12 @@ A chronological view of key inflection points in the AI-SDLC transformation.
 
 | Date | Event | Impact |
 |------|-------|--------|
+| 2026-12-01 | arXiv: "Review the Checks Instead of Code" — review by exception proposal | Proposes acceptance based on verification criteria, not manual review of every change; implications for AI safety governance |
+| 2026-11-23 | arXiv: sudo L7 benchmark — 60 staff-engineer tasks for coding agents (NeurIPS IAB) | Fable 5.2 leads at 52.2%; >50% of gating criteria test engineering judgment, not functional correctness |
+| 2026-11-21 | arXiv: prompt injection on GitHub — 145M items analyzed, 2,281 findings | First empirical quantification; orchestration (not attacks) dominates; attacks succeed 19% against one small model |
+| 2026-11-12 | arXiv: behavioral trajectories of 143K agent runs across 117 models (NeurIPS IAB) | Similar solve rates mask very different exploration/editing/testing behaviors; scaffold choice shifts strategy |
+| 2026-11-12 | arXiv: specification satisficing in coding agents — SatisFix method | Agents knowingly accept suboptimal choices; SatisFix improves pass@1 by 5–7% on DeepSWE/SWE-bench Pro |
+| 2026-11-04 | arXiv: EPISTEME — trustworthy agents via tool call intent journaling | Epistemic design exposes 90% of reward-hacking in ImpossibleBench; audit journals support pre-execution guards |
 | 2026-11-20 | Appian "Aloneware" survey: 2/3 of leaders say AI coding tools create unmaintainable software | 71% spend more time downstream despite faster coding; 82% divert ≥10% of innovation budgets to maintaining isolated AI builds |
 | 2026-11-18 | Atlassian AI SDLC Index: first continuously updated AI-SDLC dashboard (627 companies) | Bug fixes #1 AI use case (20.2%); change confidence and incident handling declining despite productivity gains |
 | 2026-11-18 | OpenAI: coding agents automate 46% of 2–4hr research tasks (up from 23%) | Jagged frontier — 79% success on monitoring, 25% on serving; median agent spend $2,400/day |
