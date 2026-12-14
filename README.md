@@ -94,6 +94,17 @@ Most awesome lists organize by tool category. This one organizes by **SDLC phase
 
 ### State of AI in Software Engineering
 
+- 🟡 `[2026-12]` [JetBrains 2026 Developer Ecosystem Report: 96% AI Adoption, Review Tax, Junior Hiring Crisis](https://www.besthub.dev/articles/jetbrains-2026-report-96-developers-use-ai-junior-hiring-plummets-67-2229b4490806) - Full report from **28,945 respondents**: **96% of working developers** now use at least one AI tool (up from 85% YoY). Claude Code tops in-work usage at **39%**, followed by GitHub Copilot 21%, ChatGPT 17%, Codex 16%. Among agent users, **60%+ of tasks** done with agents; 9% delegate all work. But the costs are mounting: **58% spend more time reviewing** AI-generated code, **42% more time correcting/rewriting** it. Junior developer hiring down **67%** since 2022; big-tech graduate hiring down 50%. **46% feel code is "no longer theirs"** — professional identity quietly eroding. ([JetBrains blog](https://blog.jetbrains.com/research/2026/08/ai-coding-agent-adoption-2026/))
+
+  <details><summary>Key findings</summary>
+
+  - 96% AI tool adoption (28,945 devs); Claude Code #1 at 39%, Copilot 21%, ChatGPT 17%, Codex 16%
+  - Review tax: 58% spend more time reviewing AI code, 42% more time correcting — net productivity gain smaller than headlines
+  - Junior hiring down 67% since 2022; "write-code-to-spec" roles down 27.5% (lowest since 1980)
+  - 46% report diminished code ownership; 55% feel more creative — identity tension
+  - Experienced devs (11+ yrs) drive agents better: 69% provide context files, 58% use spec-driven development
+  </details>
+
 - 🟡 `[2026-12]` [JetBrains × Metaculus: "AI Outlook" Forecasting Challenge — What Developers Will Let AI Do](https://blog.jetbrains.com/research/2026/12/forecasting-ai-swe/) - **6,039 forecasts from 296 participants** compared predicted vs actual developer attitudes from the 2026 Developer Ecosystem Survey. Developers were **more willing to delegate** refactoring (60% vs predicted 44%) and debugging (46% vs 34%), but **less willing to use cloud-based AI** at work (62% vs predicted 69%). Only **37%** believe AI will lower developer demand (forecasters predicted 44%). Exploratory finding: forecasters who expected AI work to be more enjoyable predicted *less* willingness among other developers to delegate — suggesting personal enthusiasm distorts expectations about peer behavior.
 
   <details><summary>Key findings</summary>
@@ -883,6 +894,19 @@ Most awesome lists organize by tool category. This one organizes by **SDLC phase
 
 ### Productivity Paradoxes & Measurement
 
+- 🟢 `[2026-12]` [Anthropic RCT: Coding Agents Boost Research Projects 14% but Zero Increase in Papers Published](https://www.anthropic.com/research/social-science-rct) - A **6-month randomized controlled trial with 400 social scientists** found Claude Code users started **14% more empirical projects** and adopted AI for data cleaning and analysis, but did **not submit or post more papers**. Barriers like data availability, writing, and peer review remain unaddressed by coding agents. First large-scale RCT measuring AI coding tools' impact on end-to-end research output rather than just coding activity. ([JQJO coverage](https://jqjo.com/2026-12-11/us/technology/en/Coding-Agents-Boost-Projects-Not-Papers/1348022))
+
+  <details><summary>Key findings</summary>
+
+  - 400 social scientists, 6-month RCT — gold-standard experimental design
+  - 14% more empirical projects started with Claude Code access
+  - Zero increase in papers submitted or posted — coding speed ≠ research output
+  - AI adopted for data cleaning/analysis; writing and peer review remain human bottlenecks
+  - Reinforces the "commits vs. releases" pattern: upstream acceleration doesn't flow through to final deliverables
+  </details>
+
+- 🔵 `[2026-12]` [Xponential Digital: Measuring AI Coding Productivity with GRC Controls](https://xponential.digital/blog/measure-ai-coding-productivity-grc/) - Framework combining **DORA metrics + Claude Code managed settings + GRC platforms** for structured AI productivity measurement. Cites IDC study showing **46.7% time savings** with Claude Code and DORA 2025 finding that AI adoption improves throughput but **increases delivery instability**. Positions governance, risk, and compliance tooling as essential infrastructure for scaling AI coding adoption.
+
 - 🟡 `[2026-12]` [Dash0/Business Insider: "AI Coding Productivity and Production Readiness" Survey](https://www.businessinsider.com/sc/dash0-survey-finds-ai-coding-gains-clash-with-reliability-risks) - Survey of **512 US software professionals** at enterprises with 250+ employees. **88% report increased team productivity** since adopting AI coding, but **61% also report increased issues or incident volume**. The bottleneck has shifted downstream: **security review (56%)**, **code review load (51%)**, and **testing/QA (50%)** emerged as new or worsened bottlenecks. Separately, McKinsey's State of AI 2026 found **32% of organizations** now avoid purchasing third-party software because they can build in-house with agentic coding tools — expanding the surface area of AI-generated code that must be maintained. ([TechNewsReel analysis](https://technewsreel.com/software-and-development/ai-coding-boosts-productivity-but-spikes-incident-volume-study-finds))
 
   <details><summary>Key findings</summary>
@@ -1512,6 +1536,8 @@ Most awesome lists organize by tool category. This one organizes by **SDLC phase
   </details>
 
 ### Organizational Impact
+
+- 🟡 `[2026-12]` [Goldman Sachs Restricts AI Coding Tools to Engineers Only](https://digestai.news/thread/goldman-sachs-restricts-ai-coding-tools-to-engineers-only) - Goldman Sachs and other major financial firms are **progressively limiting access** to AI coding assistants (Claude Code, Copilot Studio) to engineers only. Security and reverse-engineering concerns driving corporate restrictions. Signals that enterprise AI coding governance is tightening even as adoption accelerates — access is being gated by role, not just cost.
 
 - 🔵 `[2026-12]` [Machine Herald: "As AI Agents Draft More Code, Developers Describe a Loss of Craft"](https://machineherald.io/article/2026-12/04-as-ai-agents-draft-more-code-developers-describe-a-loss-of-craft-and-researchers-find-no-gain-in-skill-or-understanding/) - Synthesis of platform data and developer testimony on the **craft and skill-formation costs** of AI coding adoption. GitHub Octoverse: **40%+ of PRs** now agent-started; CNBC interviews reveal engineers losing the challenge and satisfaction that drew them to the profession. TechTarget cites research finding **no evidence that using generative AI improves learning outcomes or skill development**. Distinct from the review-bottleneck narrative — this addresses the subjective experience and human-capital dimension of the AI coding shift.
 
@@ -2341,6 +2367,8 @@ Most awesome lists organize by tool category. This one organizes by **SDLC phase
 *AI-assisted code review, quality gates, and automated feedback.*
 
 - [CodeRabbit](https://coderabbit.ai) - AI code review for pull requests.
+
+- 🔵 `[2026-12]` [Andrew Baker: "Reviewing AI-Generated Code at Scale: The Engine Got Bigger, the Wheels Did Not"](https://andrewbaker.ninja/2026/12/09/reviewing-ai-generated-code-at-scale-the-engine-and-the-wheels/) - Argues that **human line-by-line review cannot keep pace** with agent output volume. Teams must shift to **proving changes are safe** via automated tests, telemetry, performance gates, and security evidence — borrowing from hardware verification disciplines. Proposes that the review model itself must change: from "read every line" to "verify evidence of correctness."
 
 - 🟠 `[2026-12]` [arXiv: "Software Engineering After Human Comprehension? Review the Checks Instead of Code"](https://arxiv.org/abs/2612.01434) - Argues that attempting to accelerate code review misses two problems Bainbridge identified 40+ years ago: humans struggle to detect infrequent failures and gradually lose skills to intervene when automation fails. Proposes **"review by exception"**: acceptance based on independently established verification criteria rather than manual review of every change. Human review required only for changes to **specifications and verification mechanisms** and for changes outside predefined authorized classes. Implications for SE practice, AI safety, and AI governance.
 
@@ -3677,6 +3705,11 @@ A chronological view of key inflection points in the AI-SDLC transformation.
 
 | Date | Event | Impact |
 |------|-------|--------|
+| 2026-12-11 | Anthropic RCT: coding agents boost research projects 14%, zero papers published | 400 social scientists, 6 months — coding speed ≠ research output |
+| 2026-12-11 | Andrew Baker: "The engine got bigger, the wheels did not" | Human line-by-line review can't keep pace; shift to proof-based verification |
+| 2026-12-11 | Xponential Digital: GRC framework for AI coding productivity | DORA + Claude Code managed settings + GRC platforms |
+| 2026-12-04 | JetBrains full 2026 report: 96% adoption, review tax, junior hiring -67% | 28,945 devs; 58% more time reviewing; code ownership crisis (46%) |
+| 2026-12-04 | Goldman Sachs restricts AI coding tools to engineers only | Security-driven role-gating at major financial firms |
 | 2026-12-04 | Machine Herald: "Loss of Craft" — developers describe deskilling from AI agents | Engineers losing challenge/satisfaction; research finds no learning gains from GenAI use |
 | 2026-12-02 | JetBrains × Metaculus: AI Outlook forecasting challenge results | Devs more willing to delegate than predicted (refactoring 60% vs 44%); less willing on cloud AI (62% vs 69%) |
 | 2026-12-02 | Dash0/BI: 88% productivity up, 61% more incidents | Security review (56%), code review (51%), testing (50%) emerge as new bottlenecks |
