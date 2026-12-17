@@ -894,6 +894,22 @@ Most awesome lists organize by tool category. This one organizes by **SDLC phase
 
 ### Productivity Paradoxes & Measurement
 
+- 🟢 `[2026-12]` [DORA vs METR Deep-Dive: AI Adoption Correlates with Higher Throughput but Lower Stability](https://codelabsacademy.com/en/blog/does-ai-make-developers-faster-dora-metr/) - Comprehensive synthesis comparing **DORA 2026 (5K professionals)** and **METR 2026 update (57 devs, 800+ tasks)**. DORA finds AI adoption correlates with higher throughput but **lower delivery stability**. METR's returning developers were **18% faster** (vs 19% slower in 2025), but confidence intervals still include zero. Critically, developers **overestimate AI speed gains by ~40 percentage points**. The perception-reality gap may be the most important finding for engineering leaders.
+
+  <details><summary>Key findings</summary>
+
+  - DORA (5K pros): AI adoption → higher throughput but lower stability
+  - METR 2026 (57 devs, 800+ tasks): returning devs 18% faster, but CIs include zero
+  - Developers overestimate AI speed gains by ~40pp — perception ≠ reality
+  - First head-to-head comparison of the two most-cited AI productivity studies
+  </details>
+
+- 🔵 `[2026-12]` [AI Code Produces 68% More Issues Per PR — Analysis of 470 GitHub PRs](https://www.cybersecurity-insiders.com/ai-is-accelerating-code-generation-heres-how-to-protect-your-organization/) - Analysis of **470 GitHub pull requests** finds AI-authored PRs average **10.83 issues/PR vs 6.45 for human-only** — a 68% increase. Nadella warns of infrastructure "instability" as AI code outpaces review capacity. Reinforces the pattern: generation speed is outrunning quality assurance infrastructure.
+
+- 🔵 `[2026-12]` [The True Cost of an AI-Validated Task: Cost-Per-Accepted-Task Including Review and Rework](https://woliveiras.com/posts/the-cost-of-a-validated-task-with-ai-coding-agents/) - Practitioner analysis arguing the real productivity metric is **cost-per-accepted-task** including review and rework cycles, not raw task completion. Cites Cui et al. (4,867 devs): **26% more tasks completed**, but realistic enterprise ROI = **10–20% time-to-PR reduction**. Claims of 40%+ gains represent cherry-picking of best-case scenarios.
+
+- 🟡 `[2026-12]` [Enterprise GenAI ROI Reality: 72% Adoption but 90–95% See No Measurable Financial Return](https://algorithmine.com/news/generative-ai-enterprise-adoption-2026) - **72% of enterprises** now use GenAI (up from 33% two years ago), but **90–95% see no measurable financial return**. Software teams ship **26–55% more code per sprint**. Only **6% see significant profit impact**. 51% have at least one agent in production. The gap between adoption metrics and financial outcomes is the starkest yet documented.
+
 - 🟢 `[2026-12]` [Anthropic RCT: Coding Agents Boost Research Projects 14% but Zero Increase in Papers Published](https://www.anthropic.com/research/social-science-rct) - A **6-month randomized controlled trial with 400 social scientists** found Claude Code users started **14% more empirical projects** and adopted AI for data cleaning and analysis, but did **not submit or post more papers**. Barriers like data availability, writing, and peer review remain unaddressed by coding agents. First large-scale RCT measuring AI coding tools' impact on end-to-end research output rather than just coding activity. ([JQJO coverage](https://jqjo.com/2026-12-11/us/technology/en/Coding-Agents-Boost-Projects-Not-Papers/1348022))
 
   <details><summary>Key findings</summary>
@@ -1536,6 +1552,16 @@ Most awesome lists organize by tool category. This one organizes by **SDLC phase
   </details>
 
 ### Organizational Impact
+
+- 🟡 `[2026-12]` [Gartner: AI at 92% Adoption, Governance at Only 41%](https://api.finexus.net/api/news/events/ed701de3-d303-48f1-b68c-aa3636cbcd82/html) - Survey of **1,500+ leaders**: **92% use AI** but only **41% have governance frameworks** in place. **68% cannot find AI risk talent**. **59% have no model inventory** (shadow AI). Only **22%** have AI security posture management tools. The governance gap is now the largest documented disconnect in enterprise AI adoption.
+
+  <details><summary>Key findings</summary>
+
+  - 92% AI adoption vs 41% governance — 51pp gap
+  - 68% can't find AI risk talent; 59% have no model inventory (shadow AI)
+  - Only 22% have AI security posture management tools
+  - Governance gap is now the #1 enterprise AI risk factor
+  </details>
 
 - 🟡 `[2026-12]` [Goldman Sachs Restricts AI Coding Tools to Engineers Only](https://digestai.news/thread/goldman-sachs-restricts-ai-coding-tools-to-engineers-only) - Goldman Sachs and other major financial firms are **progressively limiting access** to AI coding assistants (Claude Code, Copilot Studio) to engineers only. Security and reverse-engineering concerns driving corporate restrictions. Signals that enterprise AI coding governance is tightening even as adoption accelerates — access is being gated by role, not just cost.
 
@@ -2367,6 +2393,18 @@ Most awesome lists organize by tool category. This one organizes by **SDLC phase
 *AI-assisted code review, quality gates, and automated feedback.*
 
 - [CodeRabbit](https://coderabbit.ai) - AI code review for pull requests.
+
+- 🟢 `[2026-12]` [AI Coding Models Follow Only 38–53% of Process Requirements — Microsoft/GitHub/UAlberta Preprint](https://wisevoter.com/world/2026/12/13/ai-coding-models-process-requirements-preprint) - Microsoft, GitHub, and University of Alberta preprint testing **4 AI coding models against 771 requirements** on SWE-bench Pro. Best model achieves only **52.5% compliance** with process requirements. Without explicit instructions, compliance drops to **28–42%**. Demonstrates that AI coding agents systematically skip non-functional, security, and documentation requirements unless explicitly prompted.
+
+  <details><summary>Key findings</summary>
+
+  - 4 models tested against 771 requirements on SWE-bench Pro
+  - Best compliance: 52.5%; without explicit instructions: 28–42%
+  - Non-functional, security, and documentation requirements most frequently skipped
+  - Explicit process instructions significantly improve compliance but don't close the gap
+  </details>
+
+- 🟡 `[2026-12]` [JetBrains: Development Bottleneck Has Shifted from Coding to Accountability](https://gulfbusiness.com/en/2026/interviews-2/ai-is-shifting-the-software-development-bottleneck-from-coding-to-accountability-jetbrains/) - Only **26% of engineers fully understand** the AI-generated code they ship. AI review tools miss **40–60% of bugs** in AI-generated code. The development bottleneck has shifted from writing code to **assessment, accountability, and governance**. Extends the JetBrains 2026 survey findings into an organizational diagnosis.
 
 - 🔵 `[2026-12]` [Andrew Baker: "Reviewing AI-Generated Code at Scale: The Engine Got Bigger, the Wheels Did Not"](https://andrewbaker.ninja/2026/12/09/reviewing-ai-generated-code-at-scale-the-engine-and-the-wheels/) - Argues that **human line-by-line review cannot keep pace** with agent output volume. Teams must shift to **proving changes are safe** via automated tests, telemetry, performance gates, and security evidence — borrowing from hardware verification disciplines. Proposes that the review model itself must change: from "read every line" to "verify evidence of correctness."
 
@@ -3705,6 +3743,13 @@ A chronological view of key inflection points in the AI-SDLC transformation.
 
 | Date | Event | Impact |
 |------|-------|--------|
+| 2026-12-14 | DORA vs METR deep-dive: AI adoption → higher throughput but lower stability | Devs overestimate AI speed gains by ~40pp; METR CIs still include zero |
+| 2026-12-14 | AI coding models follow only 38–53% of process requirements (MS/GitHub/UAlberta) | 4 models, 771 requirements on SWE-bench Pro; without explicit instructions: 28–42% |
+| 2026-12-14 | AI code produces 68% more issues per PR (470 GitHub PRs) | 10.83 issues/PR (AI) vs 6.45 (human); generation outpacing review |
+| 2026-12-14 | True cost of AI-validated task: realistic ROI = 10–20% | Cui et al. (4,867 devs): 26% more tasks, but 40%+ claims = cherry-picking |
+| 2026-12-14 | Gartner: AI at 92%, governance at only 41% | 68% can't find AI risk talent; 59% no model inventory; 22% have security tools |
+| 2026-12-14 | Enterprise GenAI ROI reality: 72% adoption, 90–95% no financial return | Only 6% see significant profit; 51% have an agent in production |
+| 2026-12-14 | JetBrains: bottleneck shifted from coding to accountability | Only 26% understand AI code they ship; review tools miss 40–60% of bugs |
 | 2026-12-11 | Anthropic RCT: coding agents boost research projects 14%, zero papers published | 400 social scientists, 6 months — coding speed ≠ research output |
 | 2026-12-11 | Andrew Baker: "The engine got bigger, the wheels did not" | Human line-by-line review can't keep pace; shift to proof-based verification |
 | 2026-12-11 | Xponential Digital: GRC framework for AI coding productivity | DORA + Claude Code managed settings + GRC platforms |
