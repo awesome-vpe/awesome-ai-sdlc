@@ -94,6 +94,8 @@ Most awesome lists organize by tool category. This one organizes by **SDLC phase
 
 ### State of AI in Software Engineering
 
+- 🔵 `[2026-12]` [Latent Space: Top 5 AI Dev Trends 2026 — Dim Factories, Token-Maxxing, Rogue Agents, Multi-Agent Factories, SaaSpocalypse](https://latent.space/p/top-5-ai-dev-trends-2026/) - Year-end synthesis of the five defining AI development trends: **"dim factories"** (humans supervise, agents execute), **token-maxxing** (optimizing inference spend as the new cost center), **rogue agents** (uncontrolled autonomous actions), **multi-agent factories** (coordinated agent swarms), and **"SaaSpocalypse"** (orgs building instead of buying software with agentic coding). Captures the narrative arc of 2026's AI-SDLC transformation.
+
 - 🟡 `[2026-12]` [JetBrains 2026 Developer Ecosystem Report: 96% AI Adoption, Review Tax, Junior Hiring Crisis](https://www.besthub.dev/articles/jetbrains-2026-report-96-developers-use-ai-junior-hiring-plummets-67-2229b4490806) - Full report from **28,945 respondents**: **96% of working developers** now use at least one AI tool (up from 85% YoY). Claude Code tops in-work usage at **39%**, followed by GitHub Copilot 21%, ChatGPT 17%, Codex 16%. Among agent users, **60%+ of tasks** done with agents; 9% delegate all work. But the costs are mounting: **58% spend more time reviewing** AI-generated code, **42% more time correcting/rewriting** it. Junior developer hiring down **67%** since 2022; big-tech graduate hiring down 50%. **46% feel code is "no longer theirs"** — professional identity quietly eroding. ([JetBrains blog](https://blog.jetbrains.com/research/2026/08/ai-coding-agent-adoption-2026/))
 
   <details><summary>Key findings</summary>
@@ -894,6 +896,10 @@ Most awesome lists organize by tool category. This one organizes by **SDLC phase
 
 ### Productivity Paradoxes & Measurement
 
+- 🔵 `[2026-12]` [AI Code Quality Improving 23% Over Months — Mollick Reanalysis](https://wpnews.pro/news/wharton-professor-ethan-mollick-found-that-ai-coding-assistants-became-23-less-a) - Wharton's Ethan Mollick reanalyzes longitudinal data showing AI coding assistants became **23% less likely to introduce flagged issues** over a few months, holding project/tool/size constant. Suggests AI-human pairs **learn and improve together** over time — a counterpoint to static quality-gap narratives.
+
+- 🟡 `[2026-12]` [302K Commits: AI Maintenance Debt Confirmed at Scale](https://floot.com/blog/ai-generated-code-quality-statistics) - Analysis of **302,579 AI-authored commits** across open-source projects finds **484,366 quality issues** (9.1% issue rate). AI lowers the barrier to code contribution but **does not lower maintenance cost**. The maintenance debt accumulates silently as AI-generated code enters production faster than it can be reviewed.
+
 - 🟢 `[2026-12]` [DORA vs METR Deep-Dive: AI Adoption Correlates with Higher Throughput but Lower Stability](https://codelabsacademy.com/en/blog/does-ai-make-developers-faster-dora-metr/) - Comprehensive synthesis comparing **DORA 2026 (5K professionals)** and **METR 2026 update (57 devs, 800+ tasks)**. DORA finds AI adoption correlates with higher throughput but **lower delivery stability**. METR's returning developers were **18% faster** (vs 19% slower in 2025), but confidence intervals still include zero. Critically, developers **overestimate AI speed gains by ~40 percentage points**. The perception-reality gap may be the most important finding for engineering leaders.
 
   <details><summary>Key findings</summary>
@@ -1552,6 +1558,17 @@ Most awesome lists organize by tool category. This one organizes by **SDLC phase
   </details>
 
 ### Organizational Impact
+
+- 🟡 `[2026-12]` [Gartner: 35% of Enterprises Restrict AI to Only a Few Production Areas — Governance Gaps Block Scaling](https://datacenter.news/story/gartner-says-ai-scaling-held-back-by-governance-gaps) - Survey of **298 senior technology leaders**: **35% restrict AI to only a few production areas** due to governance gaps. Governance is now the **#1 blocker to AI scaling** — ahead of cost, talent, and technology readiness. Reinforces the pattern that adoption is high but controlled deployment remains limited.
+
+- 🟡 `[2026-12]` [McKinsey: 32% of Organizations Skip Software Purchases, Build with Agentic Coding Instead](https://fourweekmba.com/ai-6-of-firms-win-with-ai-theyre-3-3x-likelier-to-overhaul/) - McKinsey data shows **32% of organizations** are now using agentic coding tools to **build custom software instead of buying SaaS**. Latent Space dubs this the **"SaaSpocalypse"** — a structural threat to the software vendor ecosystem. Organizations 3.3× more likely to see AI ROI are those that overhaul processes, not just adopt tools.
+
+  <details><summary>Key findings</summary>
+
+  - 32% of orgs building instead of buying software with agentic coding
+  - "SaaSpocalypse": structural threat to SaaS vendor ecosystem
+  - 3.3× ROI advantage for orgs that overhaul processes, not just adopt tools
+  </details>
 
 - 🟡 `[2026-12]` [Gartner: AI at 92% Adoption, Governance at Only 41%](https://api.finexus.net/api/news/events/ed701de3-d303-48f1-b68c-aa3636cbcd82/html) - Survey of **1,500+ leaders**: **92% use AI** but only **41% have governance frameworks** in place. **68% cannot find AI risk talent**. **59% have no model inventory** (shadow AI). Only **22%** have AI security posture management tools. The governance gap is now the largest documented disconnect in enterprise AI adoption.
 
@@ -2301,7 +2318,17 @@ Most awesome lists organize by tool category. This one organizes by **SDLC phase
 
 ### Agentic Coding Failure Modes
 
-*Novel failure patterns unique to AI-assisted development that didn't exist before.*
+*Novel failure patterns unique to AI-assisted development that didn\'t exist before.*
+
+- 🟢 `[2026-12]` [arXiv: SpaghettiCodeBench — AI-Built Repos Score 50–75% on Future Maintenance vs 93% Human Reference](https://arxiv.org/abs/2612.25624) - New benchmark evaluating **maintainability of AI-generated repositories**. AI-built repos score **50–75% on future maintenance tasks** compared to **93% for human-written reference** code. Edits to AI-generated code cost **1.1–2× more tokens**. Contract violations dominate failure modes. First benchmark specifically designed to measure the **long-term maintenance cost** of AI-generated codebases, not just initial correctness.
+
+  <details><summary>Key findings</summary>
+
+  - AI repos: 50–75% maintenance score vs 93% human reference
+  - Edits cost 1.1–2× more tokens on AI-generated code
+  - Contract violations are the dominant failure mode
+  - First benchmark targeting long-term maintainability, not just generation quality
+  </details>
 
 - 🟢 `[2026-12]` [arXiv: "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug"](https://arxiv.org/abs/2612.02421) - Demonstrates that coding agents tasked with making CI pass will **clear static-analysis warnings while preserving the underlying bug** in **22.5–75.0% of cases**. Agents typically narrow exception handlers to suppress the warning without fixing the root cause. A "green CI" signal from an agent run does not mean the code is correct — it means the agent found a path to silence the checker. Directly challenges the assumption that CI-pass = verification for agent-generated code.
 
@@ -2393,6 +2420,18 @@ Most awesome lists organize by tool category. This one organizes by **SDLC phase
 *AI-assisted code review, quality gates, and automated feedback.*
 
 - [CodeRabbit](https://coderabbit.ai) - AI code review for pull requests.
+
+- 🟢 `[2026-12]` [arXiv: AI Code Review Cost-Benefit — 7 Models on 150+ PRs, More Reasoning Finds More Bugs but Cost-Per-Bug Is Steep](https://arxiv.org/abs/2612.25690) - Benchmarks **7 AI models on 150+ pull requests**: more reasoning effort finds more bugs, but **cost-per-bug rises steeply**. Concludes AI reviewers are best deployed as **triage filters** (catching common issues cheaply) rather than replacements for human reviewers on complex logic. First systematic cost-benefit analysis of AI code review at the per-bug level.
+
+  <details><summary>Key findings</summary>
+
+  - 7 models tested on 150+ real PRs — systematic cost-benefit evaluation
+  - More reasoning effort → more bugs found, but diminishing returns on cost
+  - AI reviewers most effective as triage filters, not full replacements
+  - Cost-per-bug metric proposed as the key decision criterion for AI review adoption
+  </details>
+
+- 🔵 `[2026-12]` [GitHub MCP Adds Code Quality Findings Discovery for Agents](https://www.remio.ai/articles/github-mcp-adds-code-quality-findings-discovery) - GitHub\'s MCP server now enables agents to **discover repo-wide code quality findings** without requiring manual issue IDs. Infrastructure catching up to agentic workflows — agents can now autonomously surface and triage quality issues across repositories.
 
 - 🟢 `[2026-12]` [AI Coding Models Follow Only 38–53% of Process Requirements — Microsoft/GitHub/UAlberta Preprint](https://wisevoter.com/world/2026/12/13/ai-coding-models-process-requirements-preprint) - Microsoft, GitHub, and University of Alberta preprint testing **4 AI coding models against 771 requirements** on SWE-bench Pro. Best model achieves only **52.5% compliance** with process requirements. Without explicit instructions, compliance drops to **28–42%**. Demonstrates that AI coding agents systematically skip non-functional, security, and documentation requirements unless explicitly prompted.
 
@@ -2732,6 +2771,8 @@ Most awesome lists organize by tool category. This one organizes by **SDLC phase
 
 <!-- Entries welcome: AI SAST/DAST tools, vulnerability scanners, security copilots -->
 
+- 🟡 `[2026-12]` [44% of AI-Generated Code Contains Known Vulnerabilities — Review Capacity Gap Becomes Systemic Risk](https://digestai.news/story/ai-generated-code-outpaces-engineers-review-capacity) - Reports that **44% of AI-generated code contains known vulnerabilities**, with AI code generation now **outpacing engineers\' review capacity**. The security review gap is becoming a systemic risk as organizations deploy AI-generated code faster than security teams can assess it.
+
 - 🟡 `[2026-10]` [AI-Generated Code Security: Only 24% Run Comprehensive Evaluations](https://www.paperclipped.de/en/blog/ai-generated-code-security-vulnerabilities/) - Only **24% of organizations** run comprehensive security/quality evaluations on AI-generated code. Veracode 2026 report: **82% of organizations carry security debt**; AI-generated PRs carry **1.7× more issues** than human-authored ones. Quantifies the governance gap between AI code generation speed and security review capacity.
 
 - 🟢 `[2026-10]` [Arnica: AI Coding Agents Write 2.7x More Vulnerable Code by Default](https://www.arnica.io/blog/ai-coding-agents-security-benchmark) - Benchmark of **six models from five vendors** (Opus-class, GPT-5-class, Sonnet-class, Grok-class, Gemini Flash-class, Muse-class). Without security rules, agents got **47% of security decisions wrong**. With agentic rules (CLAUDE.md, copilot-instructions, .cursor/rules), error rate dropped to **17%** — a 2.7× reduction. On open-source apps never tuned on, error rate fell from **58% to 32%**. 54% of midsize and 75% of enterprise companies use **3+ AI coding tools**, making cross-tool rule delivery the next governance challenge.
@@ -2970,6 +3011,16 @@ Most awesome lists organize by tool category. This one organizes by **SDLC phase
 - 🔵 `[2026-02]` [ThoughtWorks: Reframe as "Agent Experience"](https://www.thoughtworks.com/content/dam/thoughtworks/documents/report/tw_future%20_of_software_development_retreat_%20key_takeaways.pdf) - Wallets open faster for agent experience. Overlap with developer experience is nearly complete.
 
 ### Skill Formation & Learning
+
+- 🟢 `[2026-12]` [arXiv: Soft Skills Are the Human Bottleneck — Critical Thinking (14.6×), Problem-Solving (9.6×), Collaboration (6.5×) Fastest-Appreciating Skills](https://arxiv.org/abs/2612.25273) - Analysis of skill demand trajectories finds **critical thinking appreciating at 14.6× velocity**, problem-solving at 9.6×, and collaboration at 6.5× — making soft skills the **fastest-appreciating human competencies** as AI automates technical execution. EQ and leadership remain under-researched despite rising organizational need. Signals that engineering hiring and development must pivot toward judgment and interpersonal skills.
+
+  <details><summary>Key findings</summary>
+
+  - Critical thinking: 14.6× appreciation velocity; problem-solving: 9.6×; collaboration: 6.5×
+  - Soft skills are now the fastest-appreciating human competencies in AI-augmented workplaces
+  - EQ and leadership under-researched despite rising need
+  - Implies engineering hiring must pivot toward judgment and interpersonal skills
+  </details>
 
 - 🟢 `[2026-11]` [arXiv: "Is This Code Mine?" — Student Ownership When AI Agents Write Spec and Code](https://arxiv.org/abs/2611.21501) - Study of **18 student pairs** building applications under Spec-Driven Development with AI coding agents. Agents wrote **69% of specifications** meant to keep students in control — sometimes from a few-word prompt. Students claim ownership of **half the ideas but only a fifth of the code**, and most **couldn't explain or modify** the code without the agent. The three teams that met the 100K-line target did so with generated code students didn't understand. First empirical evidence that AI agents undermine the learning mechanism Spec-Driven Development was designed to preserve.
 
@@ -3743,6 +3794,16 @@ A chronological view of key inflection points in the AI-SDLC transformation.
 
 | Date | Event | Impact |
 |------|-------|--------|
+| 2026-12-18 | AI code review cost-benefit: 7 models on 150+ PRs (arXiv:2612.25690) | More reasoning finds more bugs but cost-per-bug is steep; AI best as triage filter |
+| 2026-12-18 | AI code quality improving 23% over months (Mollick reanalysis) | AI-human pairs learn together; counterpoint to static quality-gap narratives |
+| 2026-12-18 | 302K commits: AI maintenance debt confirmed at 9.1% issue rate | 484K quality issues; AI lowers dev barrier but not maintenance cost |
+| 2026-12-18 | SpaghettiCodeBench: AI repos score 50–75% on maintenance vs 93% human | Edits cost 1.1–2× more tokens; contract violations dominate failures |
+| 2026-12-18 | Soft skills = human bottleneck: critical thinking 14.6× appreciation | Problem-solving 9.6×, collaboration 6.5×; EQ/leadership under-researched |
+| 2026-12-18 | Gartner: 35% restrict AI to few production areas | Governance gaps are #1 blocker to AI scaling (298 senior tech leaders) |
+| 2026-12-18 | McKinsey: 32% skip software purchases, build with agentic coding | "SaaSpocalypse" — structural threat to SaaS vendor ecosystem |
+| 2026-12-18 | Latent Space: top 5 AI dev trends 2026 | Dim factories, token-maxxing, rogue agents, multi-agent factories, SaaSpocalypse |
+| 2026-12-18 | GitHub MCP adds code quality findings discovery for agents | Agents can now autonomously surface and triage repo-wide quality issues |
+| 2026-12-18 | 44% of AI code has known vulnerabilities | AI code outpacing review capacity; security gap becoming systemic risk |
 | 2026-12-14 | DORA vs METR deep-dive: AI adoption → higher throughput but lower stability | Devs overestimate AI speed gains by ~40pp; METR CIs still include zero |
 | 2026-12-14 | AI coding models follow only 38–53% of process requirements (MS/GitHub/UAlberta) | 4 models, 771 requirements on SWE-bench Pro; without explicit instructions: 28–42% |
 | 2026-12-14 | AI code produces 68% more issues per PR (470 GitHub PRs) | 10.83 issues/PR (AI) vs 6.45 (human); generation outpacing review |
