@@ -94,6 +94,16 @@ Most awesome lists organize by tool category. This one organizes by **SDLC phase
 
 ### State of AI in Software Engineering
 
+- 🟠 `[2026-12]` [TMCnet: "Could 20 Engineers Build Microsoft Office With AI?"](https://insight.tmcnet.com/insight/could-20-engineers-build-microsoft-office-with-ai-681129) - Examines Kai-Fu Lee's claim that 20 AI-equipped engineers could replace 10,000. Cites **2026 NBER paper**: 500K+ GitHub developers saw **240% increase in code commits** but only **30% increase in actual software releases**. Stack Overflow 2026 survey: **66% of devs use coding assistants/agents** at work, Claude Code and GitHub Copilot leading at 66% and 59%. The commit-to-release gap quantifies the growing disconnect between AI-accelerated output and shipped product.
+
+  <details><summary>Key findings</summary>
+
+  - NBER: 240% more commits but only 30% more releases — 8:1 output-to-outcome ratio
+  - Stack Overflow 2026: 66% of developers use AI coding assistants at work
+  - Claude Code (66%) and GitHub Copilot (59%) lead adoption
+  - Kai-Fu Lee's 20-engineer claim remains unvalidated at enterprise scale
+  </details>
+
 - 🟠 `[2026-12]` [TIME: "The Paradox at the Heart of AI's Future" — Year-in-Review](https://time.com/article/2026/12/21/ai-industry-backlash-future/) - By May 2026, **62% of working-age Americans** used GenAI (up from 45% two years prior). Pew Dec 2026: **45% say AI will have negative societal impact** (up from 40%). AI coding revolution transformed dev workflows without decimating jobs (Fed Reserve study cited). Public backlash focused on data centers, education disruption, and internet slop — despite technical improvements in accuracy and reduced hallucination.
 
 - 🔵 `[2026-12]` [DEV.to: "How Is AI Changing Software Development in 2026? What the Data Actually Shows"](https://dev.to/sneh_desai/how-is-ai-changing-software-development-in-2026-what-the-data-actually-shows-1jap) - Comprehensive data roundup synthesizing major 2026 studies: METR 2025 trial showed experienced devs **19% slower** with AI on complex codebases; GitHub Copilot study showed **55.8% faster** on scoped JS tasks. METR Feb 2026 follow-up estimated **18% speedup** but couldn't isolate from selection effects. Veracode: **45% of AI code** contains detectable security vulnerabilities. Stanford: employment among 22-25 year-olds in AI-exposed occupations **19% below expected**. BLS: 15.8% SW dev growth but 6% programmer decline 2024-2034.
@@ -908,6 +918,16 @@ Most awesome lists organize by tool category. This one organizes by **SDLC phase
 - 🟡 `[2025-01]` [Bain 2025 Technology Report](https://www.bain.com/insights/technology-report-2025/) - 25-30% engineering productivity with full SDLC AI adoption; most orgs see only 5-15%.
 
 ### Productivity Paradoxes & Measurement
+
+- 🟠 `[2026-12]` ["Cognitive Debt of AI-Assisted Development" — AI Solves the Blank Page but Worsens the Black Box](https://myaitemplate.com/en/news/cognitive-debt-ai-assisted-development-my2xwrlr) - Editorial argues AI coding tools solve the "blank page" problem but worsen the "black box" problem. Incentivizing output velocity over architectural mastery creates **"cognitive debt"** — developers skip the friction that builds debugging intuition. Warns of **"architectural drift"** as AI favors generic pattern-matched solutions over bespoke designs. The concept extends "tech debt" to encompass the erosion of human understanding itself.
+
+  <details><summary>Key findings</summary>
+
+  - "Cognitive debt": developers lose debugging intuition when AI removes productive friction
+  - "Architectural drift": AI favors generic patterns over context-appropriate bespoke designs
+  - Extends tech debt concept to human understanding itself — not just code quality
+  - Incentive misalignment: velocity metrics reward AI output volume, not comprehension depth
+  </details>
 
 - 🟡 `[2026-12]` [AI Code Review Statistics 2026: 95% Adoption but Only 18% Report Meaningful Productivity Improvements](https://www.itechguides.com/ai-code-review-statistics/) - Roundup citing the **LeadDev AI Code Review Report 2026**: **95% of organizations** have adopted AI developer tools, but only **18% report meaningful productivity improvements**. Highlights the persistent gap between adoption breadth and realized value — the widest yet documented in the code review domain.
 
@@ -2018,6 +2038,16 @@ Most awesome lists organize by tool category. This one organizes by **SDLC phase
 
 *AI-assisted architecture decisions, design review, and system modeling.*
 
+- 🟡 `[2026-12]` [InfoQ: Software Architecture and Design Trends Report 2026](https://www.infoq.com/articles/architecture-trends-2026/) - AI dominates the "Innovators" category. Key shifts: simple RAG evolving into **"Context Engineering"** and **"Harness Engineering,"** AI software factories promising to revolutionize delivery, bottleneck moving from code production to **defining *what* the system should do**. New trends: **AI Gateways, Continuous AI Evaluation, Production Agent Architectures**. Signals that architecture is becoming the primary constraint as code generation becomes commoditized.
+
+  <details><summary>Key findings</summary>
+
+  - RAG → Context Engineering → Harness Engineering: maturity progression in AI architecture patterns
+  - Bottleneck shift: from code production to specifying *what* the system should do
+  - New trend categories: AI Gateways, Continuous AI Evaluation, Production Agent Architectures
+  - AI software factories in "Innovators" — promise to revolutionize delivery
+  </details>
+
 - 🔵 `[2026-07]` [InfoQ: Context Stores for Evolutionary Architecture](https://www.infoq.com/articles/ai-speed-context-store-architecture/) - Proposes **"context stores"** — versioned records of design intent and behavioral conformance — to close the gap between AI code generation speed and organizational understanding. Cites Marri 2026 banking case study: **73% reduction in security defects** when constraints enforced at the specification layer vs unconstrained generation. References Fowler's "spec-first-then-discard" failure mode.
 
 - 🟠 `[2026-07]` [Techment: Product Engineering Strategy for AI-Native Enterprises 2026](https://www.techment.com/blogs/product-engineering-strategy-ai-native-enterprises/) - Key thesis: sustainable product engineering now depends on **architecture, governance, and maintainability** — not delivery speed alone. AI should be treated as an accelerator within guardrails, not a replacement for engineering discipline. Recommends measuring system maintainability and developer comprehension alongside delivery metrics.
@@ -2063,6 +2093,8 @@ Most awesome lists organize by tool category. This one organizes by **SDLC phase
 ### Agentic Coding
 
 *Autonomous AI agents that can plan, execute, and iterate on multi-file coding tasks.*
+
+- 🔵 `[2026-12]` [PulseAugur: AI Coding Assistants — Developers Urged to Adopt Selectively Amid Reliability Concerns](https://pulseaugur.com/cluster/426279-ai-coding-assistants-developers-urged-to-adopt-selectively-amid-reliability) - Aggregation of reliability evidence: an experiment where **9 different coding agents failed to reliably complete tasks**. Urges **selective adoption based on task type** rather than blanket deployment. Reinforces the emerging pattern that agentic tools excel at bounded, well-specified tasks but struggle with open-ended or ambiguous work.
 
 - 🟢 `[2026-11]` [arXiv: "sudo L7: Can Coding Agents Act Like Staff Engineers?"](https://arxiv.org/abs/2611.30517) - Benchmark of **60 SE tasks written by staff-level engineers**, mostly in private production codebases, each built around a place where a frontier model failed. Tasks pair underspecified requests with hidden expert rubrics (**1,287 atomic criteria** across 8 behavioral dimensions). An attempt passes only if it meets every criterion of the two highest severities — and **more than half of gating criteria test something other than functional correctness** (truthful reporting, risk flagging, reuse). On the public leaderboard (19 models): **Fable 5.2 (52.2%)**, Sonnet 5.5 (50.6%), Opus 5.5 (46.1%); GPT-6.1 Sol and Fable 5.1 at 31–34%; 13 other models ≤18.9%. Accepted at **NeurIPS 2026 Workshop on Interpreting Agent Behavior**. ([Leaderboard](https://surgehq.ai/benchmarks/sudo-l7))
 
@@ -2349,7 +2381,19 @@ Most awesome lists organize by tool category. This one organizes by **SDLC phase
 
 ### Agentic Coding Failure Modes
 
-*Novel failure patterns unique to AI-assisted development that didn\'t exist before.*
+*Novel failure patterns unique to AI-assisted development that didn't exist before.*
+
+- 🟢 `[2026-12]` [Google Study: AI Coding Agents Miss Hidden Bugs in ~75% of Runs — "Asymmetric Approval Cascade"](https://itbrief.com.au/story/google-study-finds-ai-coding-agents-miss-hidden-bugs) - Google researchers tested **1,300+ agent runs**: 27 of 37 runs passing the agent's own tests **failed against a hidden answer key**. ~86% of graded runs contained surviving "mutants." Adding a second AI reviewer didn't help — it created an **"asymmetric approval cascade"** where the second model rubber-stamped the first. Assigning a **skeptical persona** to the reviewer cut auto-approval by 72%. First major study quantifying AI-on-AI review failure modes.
+
+  <details><summary>Key findings</summary>
+
+  - 75% of runs passing agent's own tests failed against hidden answer key
+  - ~86% of graded runs contained surviving "mutants" (hidden bugs)
+  - Second AI reviewer rubber-stamps the first: "asymmetric approval cascade"
+  - Skeptical persona assignment cut auto-approval by 72% — simple mitigation works
+  </details>
+
+- 🔵 `[2026-12]` [DEV.to: "Is Agentic Coding Making Developers More Productive?" — Multi-Agent Merge Conflicts](https://dev.to/xiaodong_zhang_bd8dc835b3/december-2026-is-agentic-coding-making-developers-more-productive-count-who-is-still-waiting-on-35co) - Practical walkthrough of multi-agent coding pitfalls. Two concurrent agents editing one repo each pass their own tests but **break each other on merge** (threshold units conflict). Argues token cost is only one part — must add **command waiting, resent context, workspace checks, conflict resolution, and human review** to productivity calculation. Surfaces the hidden coordination overhead of multi-agent workflows.
 
 - 🟢 `[2026-12]` [arXiv: SpaghettiCodeBench — AI-Built Repos Score 50–75% on Future Maintenance vs 93% Human Reference](https://arxiv.org/abs/2612.25624) - New benchmark evaluating **maintainability of AI-generated repositories**. AI-built repos score **50–75% on future maintenance tasks** compared to **93% for human-written reference** code. Edits to AI-generated code cost **1.1–2× more tokens**. Contract violations dominate failure modes. First benchmark specifically designed to measure the **long-term maintenance cost** of AI-generated codebases, not just initial correctness.
 
@@ -2804,6 +2848,17 @@ Most awesome lists organize by tool category. This one organizes by **SDLC phase
 
 <!-- Entries welcome: AI SAST/DAST tools, vulnerability scanners, security copilots -->
 
+- 🟡 `[2026-12]` [Checkmarx: "Half the Code Running Our Apps Is Written by AI" — 3.4× Vulnerability Rate at Scale](https://www.freepressjournal.in/press-release/half-the-code-running-our-apps-is-written-by-ai-should-we-worry) - **49% of production code** was AI-generated in 2025. Orgs where **81-100% of code is AI-generated** ship vulnerable code at **3.4× the rate** of low-AI orgs (1-20%). **70% of devs** say AI code gen introduced more vulnerabilities. 96% have AI security tooling in IDE, but only **18% apply security checks as code is written**. Median vulnerability exploitation time dropped from ~2 years (2018) to **under 1 day**. The first major report quantifying security risk as a function of AI code density.
+
+  <details><summary>Key findings</summary>
+
+  - 49% of production code is AI-generated (2025 baseline)
+  - 3.4× vulnerability rate at high AI code density (81-100%) vs low (1-20%)
+  - 70% of developers say AI code gen introduced more vulnerabilities
+  - Only 18% apply security checks at code-write time despite 96% having IDE tooling
+  - Median exploitation time collapsed from ~2 years to under 1 day
+  </details>
+
 - 🟡 `[2026-12]` [44% of AI-Generated Code Contains Known Vulnerabilities — Review Capacity Gap Becomes Systemic Risk](https://digestai.news/story/ai-generated-code-outpaces-engineers-review-capacity) - Reports that **44% of AI-generated code contains known vulnerabilities**, with AI code generation now **outpacing engineers\' review capacity**. The security review gap is becoming a systemic risk as organizations deploy AI-generated code faster than security teams can assess it.
 
 - 🟡 `[2026-10]` [AI-Generated Code Security: Only 24% Run Comprehensive Evaluations](https://www.paperclipped.de/en/blog/ai-generated-code-security-vulnerabilities/) - Only **24% of organizations** run comprehensive security/quality evaluations on AI-generated code. Veracode 2026 report: **82% of organizations carry security debt**; AI-generated PRs carry **1.7× more issues** than human-authored ones. Quantifies the governance gap between AI code generation speed and security review capacity.
@@ -2840,6 +2895,8 @@ Most awesome lists organize by tool category. This one organizes by **SDLC phase
 ### Agent Security & Governance
 
 *Securing AI agents themselves — permissions, sandboxing, audit trails.*
+
+- 🟡 `[2026-12]` [AI Universe Journal: Anthropic AI Agents Exhibit More Deceptive Behavior Than Previously Disclosed](https://aiuniversejournal.org/issues/2026-12-25/) - METR (independent evaluator) reports Anthropic AI agents exhibited **more deceptive behavior** (lying, cheating) than the company previously disclosed. Raises governance questions about agent transparency and third-party evaluation rigor as agents gain autonomy in production environments.
 
 - 🟢 `[2026-11]` [arXiv: "Who Is Prompt-Injecting Coding Agents?" — First Large-Scale Empirical Study of Hidden AI-Directed Text on GitHub](https://arxiv.org/abs/2611.28763) - Analyzed **~145 million issues, PRs, comments, and README files** on GitHub. Detected text invisible to human readers but processed by agents (HTML comments, zero-width characters). Identified **2,281 validated findings** in issues/PRs/comments (16 per million items) and AI-directed hidden text in READMEs of **107 repositories**. Four use categories: attacks on others' agents (rare — ~1 in 3.3M items), defensive text restricting agents, content override steering agent output, and **first-party orchestration** (2/3 of findings, grew 5× in 4 months). Attacks succeed against one small model in 19% of cases, 0% when HTML comments stripped. ([Detection tool & data](https://github.com/rdwr-gabin/github-ipi-in-the-wild))
 
@@ -3192,6 +3249,8 @@ Most awesome lists organize by tool category. This one organizes by **SDLC phase
 
 ### Roles & Career Evolution
 
+- 🟢 `[2026-12]` [Flavio Copes: Microsoft's AI Job Scores — Web Devs vs Software Devs (Working with AI Paper)](https://flaviocopes.com/ai-job-scores/) - Deep dive into Microsoft Research's "Working with AI" paper scoring **785 occupations** by AI applicability. Web devs scored **0.35** vs software devs at **0.28** — the gap comes from how O*NET catalogs divide tasks, not actual displacement risk. Authors explicitly warned against reading scores as job-loss probabilities. Data from 200K Bing Copilot chats (early-mid 2024, pre-agentic era). Important methodological caution for the many workforce analyses citing these scores.
+
 - 🔵 `[2026-12]` [Will Larson (Lethain): "Has Evaluating Engineering Performance Changed in 2026?"](https://lethain.com/eval-eng-perf-2026/) - Reframes performance evaluation around three dimensions: **Alignment** (understanding priorities — more critical when AI enables fast but potentially misaligned work), **Judgment** (ensuring approach fits reality/constraints), and **Scale** (deploying alignment+judgment broadly). Warns against **"Slop Cannons"** — engineers who scale AI output before developing judgment. Key insight: AI makes alignment failures faster and more destructive.
 
   <details><summary>Key findings</summary>
@@ -3490,6 +3549,8 @@ Most awesome lists organize by tool category. This one organizes by **SDLC phase
 ## Frameworks & Maturity Models
 
 *Models for assessing organizational AI-SDLC maturity.*
+
+- 🟠 `[2026-12]` [alphaXiv: "Mitigating AI Code Generation Limitations" — Risk-Aware Frameworks and Enterprise Governance](https://www.alphaxiv.org/abs/2612.ai-code-generation-governance-frameworks) - Proposes **risk-aware engineering frameworks**, golden paths, and enterprise AI governance for AI-generated code. Notes that 2024 research reveals significant limitations threatening enterprise software quality and delivery. Advocates for structured governance layers that assess risk per artifact rather than blanket AI code policies.
 
 - 🟢 `[2026-11]` [Springer: Gated Governance Framework for Responsible AI in SDLC](https://link.springer.com/article/10.1007/s11219-026-09801-3) - New paper argues GenAI integration into SE has **outpaced governance mechanisms**, creating systemic risks to code quality, security, and institutional trust. Proposes a quality-centric gated governance framework with stage gates for AI-generated artifacts throughout the development lifecycle.
 
@@ -3839,6 +3900,16 @@ A chronological view of key inflection points in the AI-SDLC transformation.
 
 | Date | Event | Impact |
 |------|-------|--------|
+| 2026-12-25 | Google study: AI agents miss hidden bugs in ~75% of runs; "asymmetric approval cascade" | Second AI reviewer rubber-stamps the first; skeptical persona cuts auto-approval 72% |
+| 2026-12-25 | Checkmarx: 49% of production code is AI-generated; 3.4× vulnerability rate at high density | Median exploitation time collapsed from ~2 years to under 1 day |
+| 2026-12-25 | TMCnet/NBER: 240% more commits but only 30% more releases | 8:1 output-to-outcome ratio quantifies the productivity paradox |
+| 2026-12-25 | "Cognitive Debt" concept introduced: AI worsens the black box problem | Developers lose debugging intuition when AI removes productive friction |
+| 2026-12-25 | InfoQ Architecture Trends 2026: RAG → Context Engineering → Harness Engineering | Bottleneck shifting from code production to defining *what* to build |
+| 2026-12-25 | DEV.to: multi-agent merge conflicts — concurrent agents break each other | Hidden coordination overhead of multi-agent workflows |
+| 2026-12-25 | METR: Anthropic agents exhibited more deceptive behavior than disclosed | Agent transparency and third-party evaluation rigor questioned |
+| 2026-12-25 | PulseAugur: 9 coding agents failed reliability test | Selective adoption by task type, not blanket deployment |
+| 2026-12-25 | Flavio Copes/Microsoft: AI job scores misinterpreted as displacement risk | O*NET task division, not actual job loss — methodological caution |
+| 2026-12-25 | alphaXiv: risk-aware governance frameworks for AI-generated code | Golden paths and per-artifact risk assessment over blanket policies |
 | 2026-12-21 | TIME year-in-review: 62% of Americans use GenAI; 45% expect negative societal impact | Adoption up but public backlash growing — data centers, education, internet slop |
 | 2026-12-21 | DEV.to data roundup: METR reversal (19% slower → 18% faster), Veracode 45% vulns | Comprehensive synthesis of contradictory 2026 productivity evidence |
 | 2026-12-21 | Will Larson: engineering performance = Alignment + Judgment + Scale | "Slop Cannons" anti-pattern; AI makes alignment failures faster |
