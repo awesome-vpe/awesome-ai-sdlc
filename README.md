@@ -94,6 +94,8 @@ Most awesome lists organize by tool category. This one organizes by **SDLC phase
 
 ### State of AI in Software Engineering
 
+- 🔵 `[2026-12]` [Business Insider: The "Software Factory" Model Goes Mainstream — Where AI Coding Is Headed in 2027](https://www.businessinsider.com/where-ai-coding-is-headed-2027-2026-12) - Year-end analysis of AI coding in 2026. **Cursor data**: agent-generated code accepted without manual review rose from **7% to 36.3%** by mid-May. **Uber**: 70%+ of PRs attributed to AI agents by August. Engineers are shifting from writing code to **defining requirements and testing** — the "software factory" model where humans supervise and agents execute is becoming the default enterprise pattern.
+
 - 🟠 `[2026-12]` [TMCnet: "Could 20 Engineers Build Microsoft Office With AI?"](https://insight.tmcnet.com/insight/could-20-engineers-build-microsoft-office-with-ai-681129) - Examines Kai-Fu Lee's claim that 20 AI-equipped engineers could replace 10,000. Cites **2026 NBER paper**: 500K+ GitHub developers saw **240% increase in code commits** but only **30% increase in actual software releases**. Stack Overflow 2026 survey: **66% of devs use coding assistants/agents** at work, Claude Code and GitHub Copilot leading at 66% and 59%. The commit-to-release gap quantifies the growing disconnect between AI-accelerated output and shipped product.
 
   <details><summary>Key findings</summary>
@@ -919,6 +921,28 @@ Most awesome lists organize by tool category. This one organizes by **SDLC phase
 
 ### Productivity Paradoxes & Measurement
 
+- 🟢 `[2026-12]` [CIO: If AI Speeds Up Coding, Why Don't Companies See Real Benefits? — NBER + Publicis Sapient "Decision Debt"](https://www.cio.com/article/4261682/if-ai-speeds-up-coding-why-dont-companies-see-real-benefits.html) - Synthesizes the output-to-outcome gap. **NBER** study of 500K+ GitHub developers: autonomous AI agents boost coding activity **240%**, interactive agents 180%, autocomplete 30% — but actual **releases grew only ~30%**. A **Publicis Sapient** retail case study saw a **76% developer productivity boost erode to just 8% net savings** once "decision debt" (the business not ready for the pace), approval delays, and unexpected agent behaviors were accounted for. "Strong productivity gains from AI are attenuated by human bottlenecks in the production chain."
+
+  <details><summary>Key findings</summary>
+
+  - NBER: autonomous agents +240% commits, interactive +180%, autocomplete +30% — releases only +30%
+  - Publicis Sapient: 76% raw productivity gain collapsed to 8% net savings
+  - "Decision debt": organizational readiness, not code generation, is the binding constraint
+  - Human bottlenecks (review, approval, decision-making) absorb most AI acceleration
+  </details>
+
+- 🟡 `[2026-12]` [McKinsey Dec 2026: Productivity Gap Widening — Only 25% See Meaningful AI Acceleration, 30% Report Decline](https://english.punjabkesari.com/business/ai-productivity-gap-may-widen-in-2027-as-companies-struggle-to-turn-adoption-into-measurable-gains-mckinsey) - Survey of **334 engineering leaders**: only **25% see meaningful AI acceleration** (>2x gains in >25% of teams); **30% report productivity actually *declined***. The **top 20% of engineers see 55% gains** while the bottom 80% average just ~3% — a widening intra-team divergence. Key lever: **workflow redesign *before* AI adoption doubles the chance of 20%+ gains**.
+
+  <details><summary>Key findings</summary>
+
+  - Only 25% of orgs see meaningful acceleration (>2x in >25% of teams); 30% see decline
+  - Top 20% of engineers capture 55% gains vs ~3% for the bottom 80%
+  - Workflow redesign before adoption doubles odds of 20%+ gains
+  - Reinforces: adoption ≠ outcomes without structural change
+  </details>
+
+- 🟡 `[2026-12]` [Enterprise AI ROI: The Hidden Costs of Verification (Enhans.AI + HPE)](https://infotechlead.com/artificial-intelligence/enterprise-ai-roi-2027-customer-case-studies-automation-costs-100472) - **Enhans.AI State of Enterprise AI 2026**: **89.8%** of respondents saving time with AI also experienced *increased* review/revision work; **65.7% revised 30%+ of AI outputs** before use. **HPE** study of **2,450 IT leaders**: only **20% have full visibility** into AI costs/usage/value, and just **10% allow fully autonomous AI decisions**. Quantifies how verification overhead and governance blind spots erode headline ROI.
+
 - 🟠 `[2026-12]` ["Cognitive Debt of AI-Assisted Development" — AI Solves the Blank Page but Worsens the Black Box](https://myaitemplate.com/en/news/cognitive-debt-ai-assisted-development-my2xwrlr) - Editorial argues AI coding tools solve the "blank page" problem but worsen the "black box" problem. Incentivizing output velocity over architectural mastery creates **"cognitive debt"** — developers skip the friction that builds debugging intuition. Warns of **"architectural drift"** as AI favors generic pattern-matched solutions over bespoke designs. The concept extends "tech debt" to encompass the erosion of human understanding itself.
 
   <details><summary>Key findings</summary>
@@ -1597,6 +1621,18 @@ Most awesome lists organize by tool category. This one organizes by **SDLC phase
   </details>
 
 ### Organizational Impact
+
+- 🟡 `[2026-12]` [Meesho: 171% Engineering Productivity Jump with AI Agents — 65% of Pods Run Single-Engineer](https://analyticsindiamag.com/ai-news/meesho-sees-171-engineering-productivity-jump-65-of-engineering-pods-shift-to-ai-agents) - Indian e-commerce company reports a **171% engineering productivity jump**: **65% of engineering pods** now run with a **single engineer directing AI agents**. Code approval time down **41% despite 3× volume increase**. Its AI code reviewer caught **20% more bugs** than the leading commercial tool, and ML model deployment dropped from **17 days to 3**. One of the most concrete large-scale org-restructuring datasets from an Asian tech company.
+
+  <details><summary>Key findings</summary>
+
+  - 171% productivity jump; 65% of pods now single-engineer + AI agents
+  - Code approval time -41% even as PR volume tripled
+  - In-house AI reviewer caught 20% more bugs than leading commercial tool
+  - ML deployment cycle: 17 days → 3 days
+  </details>
+
+- 🔵 `[2026-12]` ["I Am Exhausted" — Developer Burnout in the Age of Pervasive AI](https://www.indiatoday.in/technology/news/story/i-am-exhausted-software-engineer-says-ai-is-making-him-work-harder-joy-is-gone-3070213-2026-12-28) - Viral Hacker News post from a **15-year veteran** describes AI-driven exhaustion: constant pressure to build and release faster, loss of the collaborative problem-solving joy, and blurred work-life boundaries as AI becomes pervasive in both work and personal life. Hundreds of comments echoed the same concerns — a human-cost counterweight to the productivity narrative and an early signal of AI-era burnout as a retention risk.
 
 - 🟡 `[2026-12]` [Teneo Vision 2027 CEO Survey: "The Great AI Expectation Gap" — 95% Expect Transformation, 7% Achieved It](https://www.prnewswire.com/news-releases/the-great-ai-expectation-gap-95-of-ceos-expect-transformation-7-have-achieved-it-302972461.html) - Survey of **400+ CEOs and 340 investors** (representing ~$42T): **95% expect AI to transform** their business, but only **7% say it has**. 76% of AI initiatives now generating measurable ROI (up from 41% YoY). 78% increasing AI investment in 2027. Large-cap CEOs more cautious (only 29% optimistic on economy vs 84% mid-cap). The expectation-reality gap is the starkest CEO-level metric published to date.
 
@@ -2382,6 +2418,16 @@ Most awesome lists organize by tool category. This one organizes by **SDLC phase
 ### Agentic Coding Failure Modes
 
 *Novel failure patterns unique to AI-assisted development that didn't exist before.*
+
+- 🟢 `[2026-12]` [TestMU AI: Do AI Coding Agents Break Working Code? — Regression Benchmark](https://www.testmuai.com/research/ai-coding-agent-regression-study/) - Benchmarked **Claude Code (Opus 5.5)** vs **Codex (GPT-6.3 Astra & GPT-6 Luna)** making 6 changes each to 3 working apps. Top models scored **84/84 checks, zero regressions**. **Codex on Luna** scored 82/84 — it **broke order-confirmation pages via a currency-switch regression**. Codex was faster (8.2 min vs 12.4) and leaner (459 vs 809 lines). Demonstrates that regression risk is model- and configuration-specific, not uniform across agents.
+
+  <details><summary>Key findings</summary>
+
+  - Top models (Claude Code Opus 5.5, Codex Astra): 84/84 checks, zero regressions
+  - Codex on Luna: 82/84 — silent currency-switch regression broke order confirmations
+  - Codex faster (8.2 vs 12.4 min) and leaner (459 vs 809 lines) than Claude Code
+  - Regression risk is model/config-specific — pick agents per task, not blanket deployment
+  </details>
 
 - 🟢 `[2026-12]` [Google Study: AI Coding Agents Miss Hidden Bugs in ~75% of Runs — "Asymmetric Approval Cascade"](https://itbrief.com.au/story/google-study-finds-ai-coding-agents-miss-hidden-bugs) - Google researchers tested **1,300+ agent runs**: 27 of 37 runs passing the agent's own tests **failed against a hidden answer key**. ~86% of graded runs contained surviving "mutants." Adding a second AI reviewer didn't help — it created an **"asymmetric approval cascade"** where the second model rubber-stamped the first. Assigning a **skeptical persona** to the reviewer cut auto-approval by 72%. First major study quantifying AI-on-AI review failure modes.
 
@@ -3626,6 +3672,8 @@ Most awesome lists organize by tool category. This one organizes by **SDLC phase
 
 | Metric | Finding | Sources |
 |--------|---------|---------|
+| Raw productivity vs net savings | **76% dev productivity boost → 8% net savings** (decision debt) | Publicis Sapient case study (Dec 2026) |
+| Meaningful AI acceleration at org level | Only **25%** see >2x gains in >25% of teams; **30% report decline** | McKinsey Dec 2026 (334 eng leaders) |
 | AI coding time reduction (self-reported) | **~52%**, but **25% of PRs are "AI slop"** | Linux Foundation 2026 survey |
 | Controlled study divergence | **55.8% faster** to **19% slower** depending on context | Safeguard.sh meta-analysis (6 RCTs) |
 | End-to-end productivity (honest range) | **25–50%**, not 10× | ByteHerald synthesis of Harvard + MIT |
@@ -3900,6 +3948,13 @@ A chronological view of key inflection points in the AI-SDLC transformation.
 
 | Date | Event | Impact |
 |------|-------|--------|
+| 2026-12-28 | NBER + Publicis Sapient: +240% commits but +30% releases; 76% productivity → 8% net savings | "Decision debt" and human bottlenecks absorb most AI acceleration |
+| 2026-12-28 | McKinsey: only 25% see meaningful AI acceleration; 30% report productivity decline | Top 20% of engineers get 55% gains vs ~3% for the rest; redesign-first doubles odds |
+| 2026-12-28 | TestMU regression benchmark: Codex-on-Luna broke working code via currency-switch | Regression risk is model/config-specific, not uniform across agents |
+| 2026-12-28 | Meesho: 171% productivity jump; 65% of pods run single-engineer + AI agents | Approval time -41% despite 3× volume; ML deploy 17d → 3d |
+| 2026-12-28 | Enterprise AI ROI: 89.8% saving time also do more review/revision work | Only 20% of leaders have full cost/value visibility (HPE, 2,450 leaders) |
+| 2026-12-28 | Business Insider: "software factory" model mainstream; Cursor no-review accepts 7%→36.3% | Uber 70%+ PRs AI-authored; engineers shift to requirements + testing |
+| 2026-12-28 | "I am exhausted": viral developer-burnout post on AI-era work intensity | Human cost / retention risk as counterweight to productivity narrative |
 | 2026-12-25 | Google study: AI agents miss hidden bugs in ~75% of runs; "asymmetric approval cascade" | Second AI reviewer rubber-stamps the first; skeptical persona cuts auto-approval 72% |
 | 2026-12-25 | Checkmarx: 49% of production code is AI-generated; 3.4× vulnerability rate at high density | Median exploitation time collapsed from ~2 years to under 1 day |
 | 2026-12-25 | TMCnet/NBER: 240% more commits but only 30% more releases | 8:1 output-to-outcome ratio quantifies the productivity paradox |
