@@ -94,6 +94,18 @@ Most awesome lists organize by tool category. This one organizes by **SDLC phase
 
 ### State of AI in Software Engineering
 
+- 🟡 `[2027-01]` [Forrester Predictions 2027: "AI Turns Up the Heat on Software Development"](https://www.forrester.com/blogs/predictions-2027-software-development/) - Three bold year-ahead predictions: (1) at least one major **AI-code-in-production failure will "blow up" a company** in 2027; (2) **15% of "accept-clicking" developers** (those who rubber-stamp AI output) will lose their jobs as judgment and architecture skills become the differentiators; (3) **35% of organizations** will add automated testing to build pipelines to contain AI-generated-code risk. Positions verification discipline and human judgment as the defining 2027 survival skills.
+
+  <details><summary>Key findings</summary>
+
+  - Prediction: ≥1 major AI-code production failure "blows up" a company in 2027
+  - 15% of "accept-clicking" developers lose jobs — judgment/architecture skills become essential
+  - 35% of orgs add automated testing to build pipelines as a guardrail
+  - Verification and human judgment reframed as core engineering competencies, not optional
+  </details>
+
+- 🔵 `[2027-01]` [SD Times: Three Developer Predictions for 2027 — Judgment, Context, and Discipline Beat the Hype](https://sdtimes.com/agentic-ai/three-developer-predictions-for-2027-judgment-context-and-discipline-beat-the-hype/) - Practitioner synthesis of where agentic development heads in 2027: (1) **human judgment** becomes the engineering superpower as code generation commoditizes; (2) **context engineering** overtakes prompt engineering as the load-bearing skill; (3) **disciplined verification workflows** separate teams that ship safely from those that ship fast and break things. Converges with Forrester and Sonar 2027 on the "verification gap" as the #1 risk for the year ahead.
+
 - 🔵 `[2026-12]` [Business Insider: The "Software Factory" Model Goes Mainstream — Where AI Coding Is Headed in 2027](https://www.businessinsider.com/where-ai-coding-is-headed-2027-2026-12) - Year-end analysis of AI coding in 2026. **Cursor data**: agent-generated code accepted without manual review rose from **7% to 36.3%** by mid-May. **Uber**: 70%+ of PRs attributed to AI agents by August. Engineers are shifting from writing code to **defining requirements and testing** — the "software factory" model where humans supervise and agents execute is becoming the default enterprise pattern.
 
 - 🟠 `[2026-12]` [TMCnet: "Could 20 Engineers Build Microsoft Office With AI?"](https://insight.tmcnet.com/insight/could-20-engineers-build-microsoft-office-with-ai-681129) - Examines Kai-Fu Lee's claim that 20 AI-equipped engineers could replace 10,000. Cites **2026 NBER paper**: 500K+ GitHub developers saw **240% increase in code commits** but only **30% increase in actual software releases**. Stack Overflow 2026 survey: **66% of devs use coding assistants/agents** at work, Claude Code and GitHub Copilot leading at 66% and 59%. The commit-to-release gap quantifies the growing disconnect between AI-accelerated output and shipped product.
@@ -920,6 +932,16 @@ Most awesome lists organize by tool category. This one organizes by **SDLC phase
 - 🟡 `[2025-01]` [Bain 2025 Technology Report](https://www.bain.com/insights/technology-report-2025/) - 25-30% engineering productivity with full SDLC AI adoption; most orgs see only 5-15%.
 
 ### Productivity Paradoxes & Measurement
+
+- 🟢 `[2027-01]` [LinearB 2026 AI Engineering Productivity Benchmarks — Elite Teams Merge 2.3×, No-AI Teams Flat](https://linearb.io/resources/ai-engineering-productivity-gap) - Large-scale benchmark across **2.7M PRs, 83K developers, and 253 organizations**. Developers with **very high AI usage merged at 2.3×** their June 2025 rate by May 2026, while teams with little or no AI stayed flat — quantifying a widening productivity gap. But autonomy lagged: only **79% of autonomous-agent PRs merged within 30 days** versus **92% for human-only** PRs. Token cost at the 90th percentile hit **$481/developer/month**, underscoring that agentic throughput carries a real and uneven cost.
+
+  <details><summary>Key findings</summary>
+
+  - 2.7M PRs / 83K devs / 253 orgs — very-high-AI-usage devs merged 2.3× their mid-2025 rate
+  - No/low-AI teams stayed flat — gap between adopters and non-adopters widening
+  - Autonomous-agent PRs merge less reliably: 79% within 30 days vs 92% human-only
+  - Token cost P90: $481/dev/month — throughput gains are not free or evenly distributed
+  </details>
 
 - 🟢 `[2026-12]` [CIO: If AI Speeds Up Coding, Why Don't Companies See Real Benefits? — NBER + Publicis Sapient "Decision Debt"](https://www.cio.com/article/4261682/if-ai-speeds-up-coding-why-dont-companies-see-real-benefits.html) - Synthesizes the output-to-outcome gap. **NBER** study of 500K+ GitHub developers: autonomous AI agents boost coding activity **240%**, interactive agents 180%, autocomplete 30% — but actual **releases grew only ~30%**. A **Publicis Sapient** retail case study saw a **76% developer productivity boost erode to just 8% net savings** once "decision debt" (the business not ready for the pace), approval delays, and unexpected agent behaviors were accounted for. "Strong productivity gains from AI are attenuated by human bottlenecks in the production chain."
 
@@ -2832,6 +2854,16 @@ Most awesome lists organize by tool category. This one organizes by **SDLC phase
 
 *AI-assisted CI/CD pipeline generation, optimization, and troubleshooting.*
 
+- 🟢 `[2027-01]` [arXiv: "AI Builds, We Analyze" — First Large-Scale Study of AI-Generated Build Code](https://arxiv.org/abs/2601.16839) - First large-scale empirical study of build/CI configuration code authored by AI agents. Found **364 maintainability and security "build smells"** across agent-authored PRs — but also observed agents **fixing pre-existing build smells**, a mixed net effect. Critically, **61% of agentic PRs merged with minimal human review**, meaning build-layer defects frequently ship unexamined. Extends the AI-code-quality conversation beyond application code into the often-overlooked build and pipeline layer.
+
+  <details><summary>Key findings</summary>
+
+  - 364 maintainability/security "build smells" identified in agent-authored build code
+  - Agents both introduce and remediate build smells — net quality impact is mixed
+  - 61% of agentic PRs merged with minimal human review — build-layer defects ship unexamined
+  - First study to quantify AI code quality in the build/CI layer, not just application code
+  </details>
+
 - 🔵 `[2026-11]` [HackerNoon: CI Infrastructure Evolving for AI-Generated Code Volume](https://hackernoon.com/avreas-faster-runners-for-github-actions-reflect-how-ai-coding-is-changing-ci) - Reports on faster GitHub Actions runners (Avrea benchmarked fastest on ARM) as AI coding agents ship more code, requiring **CI pipelines to handle higher throughput**. Signal that infrastructure is adapting to agent-era code volume — the next bottleneck after review capacity.
 
 - 🟢 `[2026-03]` [Sustainable Code Generation Using LLMs: Systematic Literature Review](https://arxiv.org/html/2603.00989) - Examines energy consumption and efficiency of LLM-generated code. Many studies claim efficiency gains but lack empirical energy analysis.
@@ -3684,6 +3716,9 @@ Most awesome lists organize by tool category. This one organizes by **SDLC phase
 | PRs merging with no review | **Up 31.3%**; median review time **+441.5%** | Faros / QA.tech |
 | Commits vs releases (autonomous agents) | **+240% commits → +80% projects → +30% releases** | NBER (500K+ devs, revised Sep 2026) |
 | AI-generated code share (committed) | **65%** (up from 42%; arrived a year early) | Sonar 2027 survey (1,026 devs) |
+| Elite-team merge rate (very high AI usage) | **2.3×** their mid-2025 rate; no-AI teams flat | LinearB 2026 AI benchmarks (2.7M PRs) |
+| Autonomous-agent PR merge reliability | **79%** within 30 days vs **92%** human-only; P90 token cost **$481/dev/mo** | LinearB 2026 AI benchmarks |
+| Autonomous software factories | **5%** of teams building now; **34%** expect to within 12 months | Sonar 2027 survey |
 | AI tool daily usage intensity | **73%** daily; **~1/3 spend 4+ hrs/day** | Stack Overflow 2026 |
 | SW dev job postings (US) | **+15%** since Feb 2025 despite AI | CNBC / BLS |
 | Code output post-AI agents | **+44% LoC, +35.7% PRs** but resolved issues only **+13.7%** | Harvard/Jellyfish Nov 2026 (720K engineers, 655 firms) |
@@ -3948,6 +3983,10 @@ A chronological view of key inflection points in the AI-SDLC transformation.
 
 | Date | Event | Impact |
 |------|-------|--------|
+| 2027-01-01 | Forrester Predictions 2027: 1 major AI-code failure "blows up" a company; 15% of accept-clickers lose jobs | Verification discipline + human judgment framed as 2027 survival skills |
+| 2027-01-01 | LinearB 2026 AI benchmarks: very-high-AI devs merge 2.3×, no-AI teams flat (2.7M PRs) | Agent PRs merge less reliably (79% vs 92%/30d); P90 token cost $481/dev/mo |
+| 2027-01-01 | arXiv "AI Builds, We Analyze": 364 build smells in agent PRs; 61% merged with minimal review | AI code-quality concern extends into the build/CI layer, not just app code |
+| 2027-01-01 | Sonar software-factory trend: 5% of teams already building autonomous factories, 34% within 12mo | Autonomy appetite outpacing verification capacity — the defining 2027 tension |
 | 2026-12-28 | NBER + Publicis Sapient: +240% commits but +30% releases; 76% productivity → 8% net savings | "Decision debt" and human bottlenecks absorb most AI acceleration |
 | 2026-12-28 | McKinsey: only 25% see meaningful AI acceleration; 30% report productivity decline | Top 20% of engineers get 55% gains vs ~3% for the rest; redesign-first doubles odds |
 | 2026-12-28 | TestMU regression benchmark: Codex-on-Luna broke working code via currency-switch | Regression risk is model/config-specific, not uniform across agents |
